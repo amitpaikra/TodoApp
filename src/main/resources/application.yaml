@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: todo
+
+  datasource:
+    url: jdbc:sqlite:todo.db
+    driver-class-name: org.sqlite.JDBC
+
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
